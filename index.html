@@ -3,246 +3,237 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Гульжан — психолог и коуч по денежным убеждениям</title>
+<title>Гульжан · @gulzhan_potok — психолог и коуч по денежным убеждениям</title>
 <meta name="description" content="Привет, я Гульжан. Женский психолог, коуч по денежным убеждениям. Интенсив «Раскрытие женственности» и личная онлайн-работа.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cream:hsl(36,40%,95%);
-  --sand:hsl(30,32%,88%);
-  --rose:hsl(8,48%,62%);
-  --rose-d:hsl(8,45%,46%);
-  --forest:hsl(150,22%,16%);
-  --ink:hsl(150,12%,14%);
-  --muted:hsl(30,10%,40%);
-  --serif:'Cormorant Garamond',Georgia,serif;
-  --sans:'Manrope',system-ui,sans-serif;
+  --ig:linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 78%,#4f5bd5);
+  --blue:#0095f6;--bg:#fff;--line:#dbdbdb;--sub:#737373;--ink:#262626;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.7;font-weight:400;overflow-x:hidden;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fafafa;color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,92%);margin:0 auto}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
-h2{font-size:clamp(2.4rem,5vw,4rem);margin-bottom:1.2rem}
-em{font-style:italic;color:var(--rose-d)}
-.eyebrow{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--rose-d);font-weight:600;margin-bottom:1.2rem;display:block}
+.col{width:min(935px,100%);margin:0 auto}
 
-/* nav */
-nav{position:fixed;inset:0 0 auto 0;z-index:50;padding:1rem 0;transition:.4s}
-nav.s{background:hsla(36,40%,95%,.88);backdrop-filter:blur(14px);box-shadow:0 1px 0 hsla(30,20%,50%,.15)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center}
-.logo{font-family:var(--serif);font-size:1.6rem;font-weight:600;letter-spacing:.02em}
-.logo span{color:var(--rose-d)}
-.links{display:flex;gap:2rem;align-items:center;font-size:.85rem;letter-spacing:.06em}
-.links a:not(.btn){position:relative}
-.links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--rose-d);transition:.3s}
-.links a:not(.btn):hover::after{width:100%}
-.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.8rem;border-radius:100px;background:var(--forest);color:var(--cream);font-size:.88rem;letter-spacing:.08em;font-weight:500;transition:.35s;border:1px solid var(--forest)}
-.btn:hover{background:var(--rose-d);border-color:var(--rose-d);transform:translateY(-3px);box-shadow:0 14px 30px -12px hsla(8,45%,35%,.6)}
-.btn.ghost{background:transparent;color:var(--ink);border-color:hsla(150,12%,14%,.35)}
-.btn.ghost:hover{color:var(--cream)}
+/* top bar */
+.top{position:fixed;top:0;left:0;right:0;z-index:30;height:56px;display:flex;align-items:center;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transform:translateY(-100%);transition:.35s}
+.top.on{transform:none}
+.top .col{display:flex;justify-content:space-between;align-items:center;padding:0 16px}
+.top b{font-size:1.05rem}
+.fbtn{display:inline-block;background:var(--blue);color:#fff;font-weight:600;font-size:.9rem;padding:.55rem 1.2rem;border-radius:10px;border:0;cursor:pointer;transition:.2s}
+.fbtn:hover{background:#1877f2;transform:scale(1.03)}
+.fbtn.gray{background:rgba(255,255,255,.22);backdrop-filter:blur(8px);color:#fff}
+.fbtn.gray:hover{background:rgba(255,255,255,.35)}
 
-/* hero */
-.hero{min-height:100vh;display:grid;align-items:center;padding:7rem 0 4rem;position:relative}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
-.hero h1{font-size:clamp(3.4rem,8.5vw,7.4rem);margin-bottom:1.6rem}
-.hero h1 small{display:block;font-size:.34em;font-family:var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-weight:400;margin-bottom:1rem}
-.hero p.lead{font-size:1.15rem;max-width:30rem;color:var(--muted);margin-bottom:2.4rem}
-.cta{display:flex;gap:1rem;flex-wrap:wrap}
-.portrait{position:relative}
-.portrait .arch{border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:3/4.2;box-shadow:0 40px 80px -30px hsla(150,30%,10%,.5)}
-.portrait img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);animation:zoom 14s ease-out forwards}
-@keyframes zoom{to{transform:scale(1)}}
-.portrait::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--rose);border-radius:999px 999px 24px 24px;z-index:-1}
-.badge{position:absolute;left:-2.5rem;bottom:3rem;background:var(--cream);padding:1.1rem 1.4rem;border-radius:18px;box-shadow:0 20px 40px -18px rgba(0,0,0,.35);font-family:var(--serif);font-size:1.25rem;line-height:1.2;animation:float 6s ease-in-out infinite}
-.badge b{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-d);margin-bottom:.2rem}
-@keyframes float{50%{transform:translateY(-10px)}}
+/* hero with bg photo */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#222}
+.hero .bg{position:absolute;inset:0;background:url(img/p0.jpg) center 78%/cover;animation:zoom 16s ease-out forwards}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.05) 35%,rgba(0,0,0,.78) 100%)}
+.hero .in{position:relative;z-index:2;width:100%;padding:0 20px 36px}
+.hero .col{display:flex;gap:clamp(20px,5vw,64px);align-items:center;flex-wrap:wrap}
+.ava{width:clamp(110px,22vw,166px);aspect-ratio:1;border-radius:50%;padding:4px;background:var(--ig);flex:none;animation:pop .9s cubic-bezier(.2,1.4,.4,1) both}
+.ava img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 20%;border:4px solid #fff}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+.info{flex:1;min-width:260px}
+.row1{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.row1 h2{font-size:1.4rem;font-weight:400}
+.tick{width:18px;height:18px;vertical-align:-3px;margin-left:4px}
+.stats{display:flex;gap:28px;margin-bottom:14px;font-size:1rem}
+.stats b{font-weight:700}
+.bio b{display:block;font-weight:600}
+.bio span{display:block;opacity:.95}
+.hello{font-size:clamp(1.9rem,6vw,3.2rem);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin-bottom:22px;text-shadow:0 2px 20px rgba(0,0,0,.4);width:100%}
+.hello i{font-style:normal;background:var(--ig);-webkit-background-clip:text;background-clip:text;color:transparent}
+.scroll{position:absolute;top:80px;right:20px;z-index:2;font-size:.8rem;opacity:.8}
 
-/* marquee */
-.marquee{background:var(--forest);color:var(--sand);overflow:hidden;padding:1.1rem 0;white-space:nowrap}
-.marquee div{display:inline-block;animation:mq 30s linear infinite;font-family:var(--serif);font-style:italic;font-size:1.6rem}
-.marquee span{margin:0 1.6rem;color:var(--rose)}
-@keyframes mq{to{transform:translateX(-50%)}}
+/* highlights */
+.hl{background:#fff;border-bottom:1px solid var(--line)}
+.hl .col{display:flex;gap:clamp(16px,4vw,40px);padding:22px 20px;overflow-x:auto;scrollbar-width:none}
+.hl a{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:.78rem;flex:none;transition:.25s}
+.hl a:hover{transform:translateY(-4px)}
+.hl .r{width:74px;height:74px;border-radius:50%;padding:3px;background:var(--ig)}
+.hl .r img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid #fff}
 
-section{padding:7rem 0}
+/* tabs */
+.tabs{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.tabs .col{display:flex;justify-content:center;gap:clamp(24px,8vw,64px)}
+.tabs a{padding:14px 0;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--sub);border-top:1px solid transparent;margin-top:-1px;transition:.2s}
+.tabs a:hover,.tabs a.act{color:var(--ink);border-top-color:var(--ink)}
+
+section{padding:48px 16px}
+.sec-t{text-align:center;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);font-weight:600;margin-bottom:22px}
+
+/* post */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:28px;max-width:900px;margin:0 auto}
+.post{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:.3s}
+.post:hover{box-shadow:0 18px 40px -20px rgba(0,0,0,.3);transform:translateY(-4px)}
+.ph{display:flex;align-items:center;gap:10px;padding:12px 14px;font-size:.88rem}
+.ph .mini{width:34px;height:34px;border-radius:50%;padding:2px;background:var(--ig)}
+.ph .mini img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.ph b{display:block;font-size:.88rem;line-height:1.2}.ph small{color:var(--sub);font-size:.74rem}
+.pimg{aspect-ratio:4/5;overflow:hidden}
+.pimg img{width:100%;height:100%;object-fit:cover;transition:1s}
+.post:hover .pimg img{transform:scale(1.05)}
+.acts{display:flex;gap:16px;padding:12px 14px 4px}
+.acts svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.8;cursor:pointer;transition:.2s}
+.acts svg:hover{transform:scale(1.15)}
+.acts .heart.liked{fill:#ed4956;stroke:#ed4956;animation:beat .4s}
+@keyframes beat{50%{transform:scale(1.35)}}
+.cap{padding:4px 14px 18px;font-size:.93rem}
+.cap h3{font-size:1.15rem;margin:6px 0}
+.cap ul{list-style:none;margin:8px 0 14px;color:#444}
+.cap li::before{content:"💗 ";font-size:.8rem}
+.cap .tag{color:#00376b;font-size:.88rem}
+.cap .fbtn{display:block;text-align:center;margin-top:12px;border-radius:8px}
+
 /* about */
-.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;align-items:center}
-.about .pics{position:relative;aspect-ratio:1/1.15}
-.about .pics img{position:absolute;object-fit:cover;border-radius:20px;box-shadow:0 30px 60px -28px rgba(0,0,0,.45)}
-.about .pics img:first-child{width:68%;height:82%;left:0;top:0}
-.about .pics img:last-child{width:52%;height:58%;right:0;bottom:0;border:8px solid var(--cream)}
-.about p{color:var(--muted);margin-bottom:1.2rem;max-width:34rem}
-.about blockquote{font-family:var(--serif);font-style:italic;font-size:1.9rem;line-height:1.25;margin:2rem 0 0;padding-left:1.4rem;border-left:2px solid var(--rose)}
+.about{background:#fff;border-block:1px solid var(--line)}
+.about .box{max-width:720px;margin:0 auto;text-align:center}
+.about h2{font-size:clamp(1.7rem,5vw,2.5rem);letter-spacing:-.02em;margin-bottom:16px}
+.about h2 i{font-style:normal;background:var(--ig);-webkit-background-clip:text;background-clip:text;color:transparent}
+.about p{color:#555;margin-bottom:12px;font-size:1.02rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:30px;text-align:left}
+.steps div{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fafafa;transition:.25s}
+.steps div:hover{border-color:#d62976;transform:translateY(-3px)}
+.steps b{display:block;font-size:1.6rem;background:var(--ig);-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps span{font-weight:600;display:block}
+.steps small{color:var(--sub)}
 
-/* services */
-.services{background:var(--sand)}
-.head{max-width:42rem;margin-bottom:3.5rem}
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
-.card{background:var(--cream);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:.5s;box-shadow:0 1px 0 hsla(30,20%,50%,.2)}
-.card:hover{transform:translateY(-8px);box-shadow:0 40px 60px -35px rgba(0,0,0,.4)}
-.card .ph{height:340px;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:1.2s}
-.card:hover .ph img{transform:scale(1.07)}
-.card .tx{padding:2.2rem 2.2rem 2.4rem;display:flex;flex-direction:column;gap:1rem;flex:1}
-.card .num{font-family:var(--serif);font-size:1rem;color:var(--rose-d);letter-spacing:.2em}
-.card h3{font-size:2.3rem}
-.card p{color:var(--muted);font-size:.97rem}
-.card ul{list-style:none;color:var(--ink);font-size:.93rem}
-.card li{padding:.45rem 0;border-top:1px solid hsla(30,20%,50%,.25)}
-.card li::before{content:"✦";color:var(--rose);margin-right:.7rem;font-size:.7rem}
-.card .btn{align-self:flex-start;margin-top:auto}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(3px,.6vw,8px);max-width:935px;margin:0 auto}
+.grid a{aspect-ratio:1;overflow:hidden;position:relative;background:#eee}
+.grid img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:.6s}
+.grid a::after{content:"❤ 💬";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35);color:#fff;font-weight:700;opacity:0;transition:.25s}
+.grid a:hover::after{opacity:1}.grid a:hover img{transform:scale(1.06)}
 
-/* path */
-.path ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:s;margin-top:3rem}
-.path li{counter-increment:s;padding-top:1.6rem;border-top:1px solid var(--ink)}
-.path li::before{content:"0" counter(s);font-family:var(--serif);font-size:3.2rem;color:var(--rose);display:block;line-height:1;margin-bottom:.8rem}
-.path h3{font-size:1.6rem;margin-bottom:.5rem}
-.path p{color:var(--muted);font-size:.93rem}
+.final{text-align:center;padding:64px 16px}
+.final h2{font-size:clamp(1.8rem,5vw,2.6rem);letter-spacing:-.02em;margin-bottom:10px}
+.final p{color:var(--sub);margin-bottom:22px}
+.final .fbtn{font-size:1rem;padding:.9rem 2rem;background:var(--ig);}
+.final .fbtn:hover{filter:brightness(1.1)}
+footer{text-align:center;color:var(--sub);font-size:.75rem;padding:24px;border-top:1px solid var(--line)}
 
-/* gallery */
-.gallery{background:var(--forest);color:var(--cream)}
-.gallery em{color:var(--rose)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem}
-.grid figure{overflow:hidden;border-radius:18px;aspect-ratio:3/4.2}
-.grid figure:nth-child(2),.grid figure:nth-child(6){transform:translateY(2rem)}
-.grid img{width:100%;height:100%;object-fit:cover;transition:1s}
-.grid figure:hover img{transform:scale(1.08)}
-
-/* cta */
-.final{text-align:center;padding:9rem 0}
-.final h2{font-size:clamp(2.8rem,7vw,5.8rem);max-width:15ch;margin:0 auto 1.5rem}
-.final p{color:var(--muted);max-width:30rem;margin:0 auto 2.5rem}
-.final .cta{justify-content:center}
-footer{padding:2rem 0;text-align:center;font-size:.8rem;letter-spacing:.12em;color:var(--muted);border-top:1px solid hsla(30,20%,50%,.25)}
-
-.rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-
-@media(max-width:900px){
-  .links a:not(.btn){display:none}
-  .hero .wrap,.about .wrap,.cards{grid-template-columns:1fr}
-  .hero{padding-top:6rem}
-  .portrait{max-width:420px;margin:0 auto;width:100%}
-  .badge{left:-.5rem}
-  .path ol{grid-template-columns:1fr 1fr}
-  .grid{grid-template-columns:1fr 1fr}
-  section{padding:5rem 0}
-}
-@media(max-width:520px){.path ol{grid-template-columns:1fr}.btn{padding:.9rem 1.4rem}}
+.rv{opacity:0;transform:translateY(30px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:600px){.stats{gap:18px;font-size:.88rem}.hero .in{padding-bottom:26px}.scroll{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<nav id="nav"><div class="wrap">
-  <a href="#top" class="logo">Гульжан<span>.</span></a>
-  <div class="links">
-    <a href="#about">Обо мне</a><a href="#work">Работа со мной</a><a href="#path">Путь</a><a href="#gallery">Моменты</a>
-    <a class="btn" id="nav-cta" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Написать</a>
-  </div>
-</div></nav>
+<div class="top" id="top"><div class="col"><b>gulzhan_potok</b><a class="fbtn" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Подписаться</a></div></div>
 
-<header class="hero" id="top"><div class="wrap">
-  <div>
-    <span class="eyebrow">Психолог · Коуч по денежным убеждениям</span>
-    <h1><small>Привет,</small>я Гульжан<br><em>мой путь к успеху</em></h1>
-    <p class="lead">Помогаю женщинам вернуться к себе, раскрыть свою женственность и выстроить здоровые отношения с деньгами — через тепло, осознанность и поток.</p>
-    <div class="cta">
-      <a class="btn" id="hero-cta" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Записаться на консультацию →</a>
-      <a class="btn ghost" href="#work">Узнать подробнее</a>
+<header class="hero">
+  <div class="bg" role="img" aria-label="Гульжан на фоне гор"></div>
+  <div class="in"><div class="col">
+    <h1 class="hello">Привет, я <i>Гульжан</i> 👋<br>Мой путь к успеху</h1>
+    <div class="ava"><img src="img/p4.jpg" alt="Гульжан"></div>
+    <div class="info">
+      <div class="row1">
+        <h2>gulzhan_potok <svg class="tick" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#0095f6"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#fff" stroke-width="2.200"/></svg></h2>
+        <a class="fbtn" id="follow" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Подписаться</a>
+        <a class="fbtn gray" id="msg" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Написать</a>
+      </div>
+      <div class="stats"><span><b>Психолог</b></span><span><b>Коуч</b> по деньгам</span><span><b>Онлайн</b></span></div>
+      <div class="bio">
+        <b>Гульжан | Женский психолог</b>
+        <span>💰 Коуч по денежным убеждениям</span>
+        <span>🌸 Интенсив «Раскрытие женственности»</span>
+        <span>💻 Личная работа онлайн</span>
+      </div>
     </div>
-  </div>
-  <div class="portrait">
-    <div class="arch"><img src="img/p4.jpg" alt="Гульжан — женский психолог"></div>
-    <div class="badge"><b>Instagram</b>@gulzhan_potok</div>
-  </div>
-</div></header>
+  </div></div>
+</header>
 
-<div class="marquee" aria-hidden="true"><div>
-  <span>✦</span>Женственность<span>✦</span>Денежные убеждения<span>✦</span>Состояние потока<span>✦</span>Принятие себя<span>✦</span>Изобилие
-  <span>✦</span>Женственность<span>✦</span>Денежные убеждения<span>✦</span>Состояние потока<span>✦</span>Принятие себя<span>✦</span>Изобилие
-  <span>✦</span>Женственность<span>✦</span>Денежные убеждения<span>✦</span>Состояние потока<span>✦</span>Принятие себя<span>✦</span>Изобилие
-  <span>✦</span>Женственность<span>✦</span>Денежные убеждения<span>✦</span>Состояние потока<span>✦</span>Принятие себя<span>✦</span>Изобилие
+<div class="hl"><div class="col">
+  <a href="#work"><div class="r"><img src="img/p2.jpg" alt=""></div>Интенсив</a>
+  <a href="#work"><div class="r"><img src="img/p3.jpg" alt=""></div>Онлайн</a>
+  <a href="#about"><div class="r"><img src="img/p1.jpg" alt=""></div>Обо мне</a>
+  <a href="#about"><div class="r"><img src="img/p5.jpg" alt=""></div>Мой путь</a>
+  <a href="#gallery"><div class="r"><img src="img/p8.jpg" alt=""></div>Моменты</a>
+  <a href="#gallery"><div class="r"><img src="img/p7.jpg" alt=""></div>Поток</a>
 </div></div>
 
-<section class="about" id="about"><div class="wrap">
-  <div class="pics rv"><img src="img/p1.jpg" alt="Гульжан в горах" loading="lazy"><img src="img/p0.jpg" alt="Гульжан на смотровой" loading="lazy"></div>
-  <div class="rv">
-    <span class="eyebrow">Обо мне</span>
-    <h2>Женщина, которая<br>прошла <em>свой путь</em></h2>
-    <p>Я Гульжан — женский психолог и коуч по денежным убеждениям. Я верю, что внутреннее состояние женщины напрямую влияет на её отношения, самореализацию и доход.</p>
-    <p>Мы вместе находим ограничивающие установки, возвращаем контакт с телом и желаниями и учимся жить в потоке — без вины, страха и борьбы.</p>
-    <blockquote>Когда женщина раскрыта — деньги, любовь и радость приходят легко.</blockquote>
-  </div>
-</div></section>
+<nav class="tabs"><div class="col"><a href="#work" class="act">Услуги</a><a href="#about">Обо мне</a><a href="#gallery">Фото</a></div></nav>
 
-<section class="services" id="work"><div class="wrap">
-  <div class="head rv">
-    <span class="eyebrow">Работа со мной</span>
-    <h2>Два способа <em>начать</em> меняться</h2>
-  </div>
-  <div class="cards">
-    <article class="card rv">
-      <div class="ph"><img src="img/p2.jpg" alt="Интенсив Раскрытие женственности" loading="lazy"></div>
-      <div class="tx">
-        <span class="num">ИНТЕНСИВ</span>
-        <h3>«Раскрытие женственности»</h3>
-        <p>Погружение в себя: вы вспомните, кто вы есть, и наполнитесь энергией, чувственностью и уверенностью.</p>
+<section id="work">
+  <div class="sec-t">Работа со мной</div>
+  <div class="posts">
+    <article class="post rv">
+      <div class="ph"><div class="mini"><img src="img/p4.jpg" alt=""></div><div><b>gulzhan_potok</b><small>Интенсив</small></div></div>
+      <div class="pimg"><img src="img/p2.jpg" alt="Интенсив Раскрытие женственности" loading="lazy"></div>
+      <div class="acts">
+        <svg class="heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.300-8-11a4.500 4.500 0 018-2.800A4.500 4.500 0 0120 10c0 5.700-8 11-8 11z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.500 7.200L3 21l1.800-6A8 8 0 1121 12z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M22 3L9.200 10.800M22 3l-7 18-4.200-8.200L2.500 8.700 22 3z"/></svg>
+      </div>
+      <div class="cap">
+        <h3>🌸 Интенсив «Раскрытие женственности»</h3>
+        Погружение в себя: вспомнить, кто ты есть, и наполниться энергией, чувственностью и уверенностью.
         <ul><li>Контакт с телом и энергией</li><li>Принятие себя и своей красоты</li><li>Женственность в отношениях и деньгах</li></ul>
-        <a class="btn" id="intensive-cta" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Хочу на интенсив</a>
+        <span class="tag">#раскрытиеженственности #гульжанпоток</span>
+        <a class="fbtn" id="intensive-cta" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Хочу на интенсив</a>
       </div>
     </article>
-    <article class="card rv">
-      <div class="ph"><img src="img/p3.jpg" alt="Онлайн-консультации психолога" loading="lazy"></div>
-      <div class="tx">
-        <span class="num">ИНДИВИДУАЛЬНО</span>
-        <h3>Личная работа онлайн</h3>
-        <p>Бережная работа один на один из любой точки мира — с психологом и коучем по денежным убеждениям.</p>
+    <article class="post rv">
+      <div class="ph"><div class="mini"><img src="img/p4.jpg" alt=""></div><div><b>gulzhan_potok</b><small>Онлайн</small></div></div>
+      <div class="pimg"><img src="img/p3.jpg" alt="Онлайн-консультации психолога" loading="lazy"></div>
+      <div class="acts">
+        <svg class="heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.300-8-11a4.500 4.500 0 018-2.800A4.500 4.500 0 0120 10c0 5.700-8 11-8 11z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.500 7.200L3 21l1.800-6A8 8 0 1121 12z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M22 3L9.200 10.800M22 3l-7 18-4.200-8.200L2.500 8.700 22 3z"/></svg>
+      </div>
+      <div class="cap">
+        <h3>💻 Личная работа онлайн</h3>
+        Бережная работа один на один из любой точки мира — с психологом и коучем по денежным убеждениям.
         <ul><li>Проработка денежных блоков</li><li>Состояние, отношения, самооценка</li><li>Удобный формат — онлайн</li></ul>
-        <a class="btn" id="online-cta" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Записаться лично</a>
+        <span class="tag">#психологонлайн #денежныеубеждения</span>
+        <a class="fbtn" id="online-cta" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">Записаться лично</a>
       </div>
     </article>
   </div>
-</div></section>
+</section>
 
-<section class="path" id="path"><div class="wrap">
-  <div class="head rv"><span class="eyebrow">Путь к успеху</span><h2>Как мы <em>идём</em> к результату</h2></div>
-  <ol class="rv">
-    <li><h3>Осознать</h3><p>Видим убеждения, которые тормозят вас в деньгах и жизни.</p></li>
-    <li><h3>Отпустить</h3><p>Бережно прорабатываем страхи, вину и старые сценарии.</p></li>
-    <li><h3>Раскрыться</h3><p>Возвращаем женственность, чувственность и опору на себя.</p></li>
-    <li><h3>Войти в поток</h3><p>Действуем легко и притягиваем изобилие в свою жизнь.</p></li>
-  </ol>
-</div></section>
-
-<section class="gallery" id="gallery"><div class="wrap">
-  <div class="head rv"><span class="eyebrow" style="color:var(--rose)">Моменты</span><h2>Жизнь <em>в потоке</em></h2></div>
-  <div class="grid rv">
-    <figure><img src="img/p5.jpg" alt="Гульжан отдыхает" loading="lazy"></figure>
-    <figure><img src="img/p6.jpg" alt="Гульжан на скамье" loading="lazy"></figure>
-    <figure><img src="img/p7.jpg" alt="Гульжан с чаем" loading="lazy"></figure>
-    <figure><img src="img/p8.jpg" alt="Гульжан улыбается" loading="lazy"></figure>
+<section class="about" id="about"><div class="box rv">
+  <div class="sec-t">Обо мне</div>
+  <h2>Женщина, которая прошла <i>свой путь</i></h2>
+  <p>Я Гульжан — женский психолог и коуч по денежным убеждениям. Я верю, что внутреннее состояние женщины напрямую влияет на её отношения, самореализацию и доход.</p>
+  <p>Вместе мы находим ограничивающие установки, возвращаем контакт с телом и желаниями и учимся жить в потоке — без вины, страха и борьбы.</p>
+  <div class="steps">
+    <div><b>01</b><span>Осознать</span><small>Увидеть блоки</small></div>
+    <div><b>02</b><span>Отпустить</span><small>Старые сценарии</small></div>
+    <div><b>03</b><span>Раскрыться</span><small>Женственность</small></div>
+    <div><b>04</b><span>Поток</span><small>Изобилие</small></div>
   </div>
 </div></section>
 
-<section class="final"><div class="wrap rv">
-  <h2>Начни свой путь <em>сегодня</em></h2>
-  <p>Напиши мне в Instagram — подберём формат, который подходит именно тебе.</p>
-  <div class="cta"><a class="btn" id="final-cta" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">@gulzhan_potok в Instagram →</a></div>
-</div></section>
+<section id="gallery">
+  <div class="sec-t">Моменты</div>
+  <div class="grid rv">
+    <a href="#gallery"><img src="img/p1.jpg" alt="" loading="lazy"></a>
+    <a href="#gallery"><img src="img/p5.jpg" alt="" loading="lazy"></a>
+    <a href="#gallery"><img src="img/p8.jpg" alt="" loading="lazy"></a>
+    <a href="#gallery"><img src="img/p6.jpg" alt="" loading="lazy"></a>
+    <a href="#gallery"><img src="img/p7.jpg" alt="" loading="lazy"></a>
+    <a href="#gallery"><img src="img/p2.jpg" alt="" loading="lazy"></a>
+  </div>
+</section>
 
+<section class="final rv">
+  <h2>Начни свой путь сегодня ✨</h2>
+  <p>Напиши мне в Instagram — подберём формат именно для тебя.</p>
+  <a class="fbtn" id="final-cta" href="https://www.instagram.com/gulzhan_potok" target="_blank" rel="noopener">@gulzhan_potok в Instagram</a>
+</section>
 <footer>© Гульжан · @gulzhan_potok</footer>
 
 <script>
-const nav=document.getElementById('nav');
-addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40));
-const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+const top_=document.getElementById('top');
+addEventListener('scroll',()=>top_.classList.toggle('on',scrollY>innerHeight*.7));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.heart').forEach(h=>h.addEventListener('click',()=>h.classList.toggle('liked')));
 </script>
 </body>
 </html>
